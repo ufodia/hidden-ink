@@ -46,12 +46,12 @@
     "screenshots": "node scripts/capture-screenshots.mjs"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.0",
-    "@types/node": "24.10.1",
-    "prettier": "3.10.1",
-    "typescript": "7.0.2",
-    "vite": "8.3.8",
-    "vitest": "5.1.0"
+    "@playwright/test": "1.66.1",
+    "@types/node": "24.19.5",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "@tesseract.js-data/eng": "1.0.0",
